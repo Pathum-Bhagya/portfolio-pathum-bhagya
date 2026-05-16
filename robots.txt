@@ -1,0 +1,25 @@
+# robots.txt for pathumbagya.com
+# Optimize search engine crawling and indexing
+
+# Allow all robots
+User-agent: *
+Allow: /
+Disallow: /private/
+Disallow: /admin/
+
+# Specific rules for Google
+User-agent: Googlebot
+Allow: /
+
+# Specific rules for Bing
+User-agent: Bingbot
+Allow: /
+
+# Sitemap location
+Sitemap: https://pathumbagya.com/sitemap.xml
+
+# Crawl delay (optional, in seconds)
+Crawl-delay: 1
+
+# Request rate (pages per 10 seconds)
+Request-rate: 30/10s
